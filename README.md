@@ -66,6 +66,7 @@ Contributions are welcome. If you would like to add new papers, datasets, or cod
 | 13 | BASICS | [BASICS: Broad quality Assessment of Static point clouds In Compression Scenarios](https://arxiv.org/pdf/2302.04796.pdf) | - |
 | 14 | PointQ-Bench | [PointQ-Bench: Benchmarking Diagnostic and Interpretable Point Cloud Quality Assessment](https://arxiv.org/abs/2605.28241) | - |
 | 15 | DAL-PCQA | [DAL-PCQA: Enabling Distortion-Level and Language-Driven Reasoning for Point Cloud Quality Assessment](https://arxiv.org/abs/2606.07938) | [Link](https://github.com/swarna96/DAL-PCQA) |
+| 16 | Light-DPCVR | [Light-DPCVR: A dataset on the impact of light on dynamic point cloud quality and user behavior in virtual reality](https://doi.org/10.1016/j.image.2026.117572) | [Link](https://zenodo.org/records/17512550) |
 
 ### Mesh Quality Assessment Datasets
 
@@ -178,6 +179,9 @@ The implementations are based on the following works:
 | 56 | SAF-Net | [Point Cloud Quality Assessment via Multi-View Structure-Aware Feature Fusion](https://doi.org/10.1609/aaai.v40i21.38847) | - |
 | 57 | Com-PCQA | [Com-PCQA: No-Reference Point Cloud Quality Assessment via Complex-Valued Feature Learning](https://doi.org/10.1109/TIP.2026.3676290) | [Code](https://github.com/LareinaSu/Com-PCQA) |
 | 58 | PCW-Graph | [Point Cloud Quality Assessment Using the Perceptual Clustering Weighted Graph (PCW-Graph) and Attention Fusion Network](https://doi.org/10.1016/j.eswa.2025.129817) | - |
+| 59 | PGS-PCQA | [PGS-PCQA: Perceptually Gated Synthetic Supervision for No-Reference Point Cloud Quality Assessment](https://arxiv.org/abs/2611.27512) | [Code](https://github.com/Fan-QY/PGS-PCQA) |
+| 60 | CMF-PCQA | [CMF-PCQA: No-reference point cloud quality assessment via cross-scale multimodal fusion](https://doi.org/10.1016/j.displa.2026.103547) | - |
+| 61 | MDGQA-Net | [Beyond a Single Score: No-reference Multi-dimensional Geometric Quality Assessment of Denoised Point Clouds](https://arxiv.org/abs/2612.01291) | - |
 
 ### Mesh QA Metrics
 
